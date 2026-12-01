@@ -1,0 +1,16 @@
+{
+  "name": "stremio-random-episode",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A zero-dependency Stremio add-on that jumps to a random series episode.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "check": "node --check src/server.js && node --check src/addon.js"
+  }
+}
