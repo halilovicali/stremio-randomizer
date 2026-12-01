@@ -53,3 +53,4 @@ For remote Stremio clients, host the service at a public HTTPS URL and install `
 
 The service sends permissive CORS headers required by Stremio and disables caching on random stream responses so a new request can produce a new episode.
 # stremio-randomizer
+# stremio-randomizer
